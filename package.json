@@ -1,0 +1,21 @@
+
+{
+  "name": "smartrent",
+  "version": "1.0.0",
+  "description": "Rental Management System",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "db:init": "node backend/scripts/initDatabase.js"
+  },
+  "dependencies": {
+    "cors": "*",
+    "dotenv": "*",
+    "express": "*",
+    "pg": "*"
+  },
+  "devDependencies": {
+    "nodemon": "*"
+  }
+}
